@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 2 -> Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Fine Dine Restaurant</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#Menu">Menu</a>
+            <a href="#Register">Register</a>
+            <a href="#Contact">Contact Us</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Welcome to Fine Dine Restaurant</h2>
+        <p>Delicious Meals, Cozy Ambience, and Perfect Service.</p>
+    </section>
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <h3>Starter</h3>
+                <ul>
+                    <li>Stuffed Mushrooms</li>
+                    <li>Veg Cutlets</li>
+                    <li>Paneer Tikka</li>
+                    <li>Grilled Pineapple</li>
+
+                </ul>
+            </div>
+            <div class="menu-card">
+                <h3>Main Course</h3>
+                <ul>
+                    <li>Paneer Butter Masala with Naan</li>
+                    <li>Veg Biryani with Raita</li>
+                    <li>Dal Tadka with Jeera Rice</li>
+                    <li>Malai Kofta with Butter Roti</li>
+                </ul>
+            </div>
+            <div class="menu-card">
+                <h3>Deserts</h3>
+                <ul>
+                    <li>Jalebi with Rabri</li>
+                    <li>Gulab Jamun</li>
+                    <li>Rasgulla / Rasmalai</li>
+                    <li>Kulfi</li>
+                </ul>
+            </div>
+            <div class="menu-card">
+                <h3>Drinks</h3>
+                <ul>
+                    <li>Fresh Lime Soda</li>
+                    <li>Mango Lassi</li>
+                    <li>Cold Coffee</li>
+                    <li>Smoothies</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="register">
+        <h2 id="reg">Register Your Table</h2>
+        <div id="table">
+        <form>
+            <label>First Name</label>
+            <input type="text" placeholder="Enter Your First Name">
+
+            <label>Last Name</label>
+            <input type="text" placeholder="Enter Your Last Name">
+            
+            <label>Email</label>
+            <input type="email" placeholder="Enter Email">
+           
+            <label>Mobile No.</label>
+            <input type="number" placeholder="Enter Your Mobile Number">
+           
+            <label>Date of Reservation</label>
+            <input type="date" placeholder="DD/MM/YEAR">
+            
+            <label>Number of Guests</label>
+            <input type="number" min="1" max="50">
+           
+            <label>Preferred Seating</label>
+            <div class="radio-group">
+            <label><input type="radio" name="Seat" value="Indoor"> Indoor</label>
+            <label><input type="radio" name="Seat" value="Outdoor"> Outdoor</label>
+            </div>
+            <label>Special Requests</label>
+            <textarea placeholder="Write here....."></textarea>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+        </div>
+    </section>
+
+    <footer id="Contact Us">
+        <p> Email: info@finedine.com  |  Phone No: 987654321</p>
+    </footer>
+</body>
+</html>
